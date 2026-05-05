@@ -1,6 +1,10 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>👯 I’m looking to collaborate on<br>🤝 I’m looking for help with<br>🌱 I’m currently learning<br>💬 Ask me about<br>⚡ Fun fact
+## 👋 About Me:
 
+🔭 I'm currently building **production-grade portfolio projects** — a real-time financial dashboard (Next.js 14, React Query, Recharts, Anthropic API) and an AI-powered drag-and-drop form builder (Zustand, dnd-kit, Firebase)
+
+🤝 I'm looking to collaborate on **ambitious React / Next.js or full-stack products** where architecture and performance actually matter
+
+💬 Ask me about **React, Next.js, TypeScript, GraphQL, Tailwind** — I've shipped across fintech, e-commerce, and audio platforms at scale
 
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/shehabemon) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shehabemon) 
