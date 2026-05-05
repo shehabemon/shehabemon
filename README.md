@@ -1,6 +1,6 @@
 ## 👋 About Me:
 
-🔭 I'm currently building **production-grade portfolio projects** — a real-time financial dashboard (Next.js 14, React Query, Recharts, Anthropic API) and an AI-powered drag-and-drop form builder (Zustand, dnd-kit, Firebase)
+🔭 I'm currently building **production-grade portfolio projects** — a real-time financial dashboard (Next.js 14, React Query, Recharts, Gemini API) and an AI-powered drag-and-drop form builder (Zustand, dnd-kit, Firebase)
 
 🤝 I'm looking to collaborate on **ambitious React / Next.js or full-stack products** where architecture and performance actually matter
 
