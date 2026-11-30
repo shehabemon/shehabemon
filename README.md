@@ -1,6 +1,6 @@
 ## 👋 About Me:
 
-🔭 I'm currently building **production-grade portfolio projects** — a real-time financial dashboard (Next.js 14, React Query, Recharts, Gemini API) and an AI-powered drag-and-drop form builder (Zustand, dnd-kit, Firebase)
+I’m a full-stack engineer working mostly with React, Next.js, TypeScript and Node.js
 
 ## 🌐 Socials:
 [![Behance](https://img.shields.io/badge/Behance-1769ff?logo=behance&logoColor=white)](https://behance.net/shehabemon) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/shehabemon) 
